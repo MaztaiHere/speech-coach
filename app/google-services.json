@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "483772116674",
+    "project_id": "speechcoach-83",
+    "storage_bucket": "speechcoach-83.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:483772116674:android:8be69808f8fad3591e555b",
+        "android_client_info": {
+          "package_name": "com.example.speechcoach"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAa5oCWtoQ3dABp8Uy5dDZ7wIVVcaoZKAY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

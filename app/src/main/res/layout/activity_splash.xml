@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:background="?attr/colorPrimaryContainer"
+    android:fitsSystemWindows="true">
+
+    <ImageView
+        android:layout_width="96dp"
+        android:layout_height="96dp"
+        android:src="@mipmap/ic_launcher"
+        android:layout_marginBottom="24dp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="SpeechCoach"
+        android:textColor="?attr/colorOnPrimaryContainer"
+        android:textSize="36sp"
+        android:textStyle="bold"
+        android:letterSpacing="0.02" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Your Personal Speech Trainer"
+        android:textColor="?attr/colorOnPrimaryContainer"
+        android:alpha="0.7"
+        android:textSize="14sp"
+        android:layout_marginTop="8dp" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Afthab O N | Screen - 1&#10;23BIT0304 | G2 + TG2"
+        android:textColor="?attr/colorOnPrimaryContainer"
+        android:alpha="0.5"
+        android:gravity="center"
+        android:textSize="12sp"
+        android:layout_marginTop="48dp" />
+
+</LinearLayout>
