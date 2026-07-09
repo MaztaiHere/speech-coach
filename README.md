@@ -140,8 +140,3 @@ graph TD
 2. **Gesture Classification**: The `HandLandmarker` scans each frame at standard intervals, passing normalized coordinates to the `GestureHelper`. It monitors whether fingers are curled towards the wrist or extended to classify hand configurations.
 3. **Audio Transcribing**: Audio buffers (PCM 16-bit) are piped through a WebSocket stream directly to Deepgram's streaming servers. Transcript updates and filler occurrences are returned dynamically.
 4. **Report Compilation**: When recording is stopped, metrics are totaled, saved to Room, and then pushed to Gemini. Gemini returns a tailored feedback report and parses a matching float value for the 5-star visual rating.
-
----
-
-## License
-This project is licensed under the MIT License. See the LICENSE file for details.
