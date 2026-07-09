@@ -19,15 +19,17 @@ SpeechCoach is an AI-powered Android application designed to help you elevate yo
 
 ## App Walkthrough
 
-| Welcome & Access | Navigation | Active Coaching |
+| Login Screen | Sign Up Screen | Main Dashboard |
 | :---: | :---: | :---: |
-| **Login** & **Sign Up** | **Main Dashboard** | **Real-Time Recording** |
-| <img src="images/login.png" alt="Login Screen" width="220"/> <br/> <img src="images/sign%20up.png" alt="Sign Up Screen" width="220"/> | <img src="images/dashboard.png" alt="Dashboard" width="220"/> | <img src="images/recording%20UI.png" alt="Recording UI" width="220"/> |
+| <img src="images/login.png" alt="Login Screen" width="260"/> | <img src="images/sign%20up.png" alt="Sign Up Screen" width="260"/> | <img src="images/dashboard.png" alt="Dashboard" width="260"/> |
 
-| Performance Analytics | Setup |
+| Recording UI | Stats Summary | AI Feedback |
+| :---: | :---: | :---: |
+| <img src="images/recording%20UI.png" alt="Recording UI" width="260"/> | <img src="images/summary.png" alt="Stats Summary" width="260"/> | <img src="images/analysis%20page.png" alt="AI Feedback Report" width="260"/> |
+
+| Transcript Tab | Settings Screen |
 | :---: | :---: |
-| **Stats Overview**, **AI Feedback** & **Transcript** | **Configuration Settings** |
-| <img src="images/summary.png" alt="Stats Summary" width="220"/> <br/> <img src="images/analysis%20page.png" alt="AI Feedback Report" width="220"/> <br/> <img src="images/transcript.png" alt="Transcript Tab" width="220"/> | <img src="images/settings.png" alt="Settings Screen" width="220"/> |
+| <img src="images/transcript.png" alt="Transcript Tab" width="260"/> | <img src="images/settings.png" alt="Settings Screen" width="260"/> |
 
 ---
 
